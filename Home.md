@@ -1,7 +1,7 @@
 For a v0.1 release/milestone, this app should be able to:
 
 - Display a table with the following columns:
-  - 
+  - asdfasdf
 - Import Hey!'s time tracking CSV file without adding duplicate entries.
 - Display 
 - Display the imported data as a table - pretty much like a spreadsheet.
