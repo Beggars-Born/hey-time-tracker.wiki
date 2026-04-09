@@ -22,4 +22,4 @@ For a v0.1 release/milestone of this app, users should be able to:
 What's **not** included in this release:
 - Charts (charts are not the same thing as reports)
 - Tags
-- The ability to split or delete individual rows in the table
+- The ability to add, split or delete individual rows of the main table
