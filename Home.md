@@ -5,8 +5,8 @@ For a v0.1 release/milestone of this app, users should be able to:
   - End
   - Duration
   - Duration (float)
-  - Billable?
-  - Billed?
+  - Billable
+  - Billed (dependent on status of Billable)
   - Category
   - Sprint
   - Client
