@@ -1,19 +1,25 @@
-For a v0.1 release/milestone, this app should be able to:
+For a v0.1 release/milestone of this app, users should be able to:
 
-- Display a table with the following columns:
-  - asdfasdf
+- View a table with the following columns:
+  - Start
+  - End
+  - Duration
+  - Duration (float)
+  - Billable?
+  - Billed?
+  - Category
+  - Sprint
+  - Client
+  - Notes
+- Filter that table according to Date, Client, Category or Sprint.
 - Import Hey!'s time tracking CSV file without adding duplicate entries.
-- Display 
-- Display the imported data as a table - pretty much like a spreadsheet.
-- Delete the entire database 
-- Edit and/or update fields in the table inline as appropriate (times and dates should not be editable, I don't think). The table in the app will have more columns than the table i
-- Display _one_ report with date filters: **Hours per Client**.
+- Delete the entire database.
+- Edit and/or update fields in the table inline as appropriate. ("As appropriate": times and dates should not be editable, I don't think.) 
+- Display _one_ report, **Total Hours**, filterable by (AND):
+  - Date
+  - Client
 
 What's **not** included in this release:
-- charts (Charts are not the same thing as reports)
-- tags
-- splitting. 
-
-https://github.com/Beggars-Born/hey-time-tracker.wiki.git
-
-* 
+- Charts (charts are not the same thing as reports)
+- Tags
+- The ability to split or delete individual rows in the table
