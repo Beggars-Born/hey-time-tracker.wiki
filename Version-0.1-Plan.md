@@ -24,4 +24,4 @@ Basic unit tests should be included before release.
 What's **not** included in this release:
 - Charts (charts are not the same thing as reports)
 - Tags
-- The ability to add, split or delete individual rows of the main table
+- The ability to add, delete or split individual rows of the main table
